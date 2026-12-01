@@ -1,26 +1,26 @@
 goos: linux
 goarch: amd64
 pkg: github.com/Voxion-Labs/VoidLAB/cmd/voidlab
-cpu: AMD EPYC 7763 64-Core Processor                
-BenchmarkVoidLABServerEditor-4   	    4423	    254812 ns/op	  207025 B/op	     704 allocs/op
+cpu: AMD EPYC 9V74 80-Core Processor                
+BenchmarkVoidLABServerEditor-4   	    6084	    180445 ns/op	  207081 B/op	     704 allocs/op
 PASS
-ok  	github.com/Voxion-Labs/VoidLAB/cmd/voidlab	1.180s
+ok  	github.com/Voxion-Labs/VoidLAB/cmd/voidlab	1.171s
 PASS
-ok  	github.com/Voxion-Labs/VoidLAB/src/ai	0.004s
+ok  	github.com/Voxion-Labs/VoidLAB/src/ai	0.003s
 PASS
 ok  	github.com/Voxion-Labs/VoidLAB/src/auth	0.003s
 PASS
 ok  	github.com/Voxion-Labs/VoidLAB/src/collab	0.003s
 PASS
-ok  	github.com/Voxion-Labs/VoidLAB/src/docker	0.003s
+ok  	github.com/Voxion-Labs/VoidLAB/src/docker	0.002s
 goos: linux
 goarch: amd64
 pkg: github.com/Voxion-Labs/VoidLAB/src/explorer
-cpu: AMD EPYC 7763 64-Core Processor                
-BenchmarkBuildWorkspaceData-4   	   11401	    105712 ns/op	   69927 B/op	     343 allocs/op
+cpu: AMD EPYC 9V74 80-Core Processor                
+BenchmarkBuildWorkspaceData-4   	   13989	     85502 ns/op	   69931 B/op	     343 allocs/op
 PASS
-ok  	github.com/Voxion-Labs/VoidLAB/src/explorer	2.123s
+ok  	github.com/Voxion-Labs/VoidLAB/src/explorer	2.076s
 PASS
-ok  	github.com/Voxion-Labs/VoidLAB/src/terminal	0.004s
+ok  	github.com/Voxion-Labs/VoidLAB/src/terminal	0.003s
 PASS
-ok  	github.com/Voxion-Labs/VoidLAB/src/wasmcore	0.003s
+ok  	github.com/Voxion-Labs/VoidLAB/src/wasmcore	0.002s
